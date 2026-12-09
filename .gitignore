@@ -1,0 +1,6 @@
+node_modules/
+*.export
+*.wallet
+.env
+dist/
+audit-data/

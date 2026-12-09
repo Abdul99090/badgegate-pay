@@ -1,0 +1,1 @@
+{"description":"BadgeGate Pay — a payment desk where agents only pay verified agents. Concordium Trusted Agents Hackathon (Encode Club).","engines":{"node":">=22"},"license":"MIT","name":"badgegate-pay","private":true,"scripts":{"demo:flow":"node src/demo/runFlow.ts","test":"node --test tests/*.test.ts"},"type":"module","version":"0.1.0"}
